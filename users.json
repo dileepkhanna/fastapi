@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Dileep Khanna Lekkala",
+    "mobile": "9948318650",
+    "email": "dileeplekkala14@gmail.com",
+    "age": 20,
+    "gender": "Male",
+    "program": "computer",
+    "campus": "main",
+    "created_at": "2025-12-29T21:52:28.334816"
+  },
+  {
+    "id": 2,
+    "name": "lathika",
+    "mobile": "8008831843",
+    "email": "dileeplekkala23@gmail.com",
+    "age": 20,
+    "gender": "Male",
+    "program": "computer",
+    "campus": "main",
+    "created_at": "2025-12-29T21:54:55.798301"
+  },
+  {
+    "id": 3,
+    "name": "suvarna",
+    "mobile": "9177111358",
+    "email": "suvarna@gmail.com",
+    "age": 22,
+    "gender": "Female",
+    "program": "computer",
+    "campus": "vignan",
+    "created_at": "2025-12-29T22:19:51.202660"
+  }
+]
